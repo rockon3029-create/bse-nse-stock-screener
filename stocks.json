@@ -8,14 +8,24 @@
       "name": "Yes Bank"
     },
     {
+      "symbol": "VEDL",
+      "sector": "Metals & Mining",
+      "name": "Vedanta Ltd"
+    },
+    {
       "symbol": "BIOCON",
       "sector": "Pharma",
       "name": "Biocon Ltd"
     },
     {
-      "symbol": "TATAPOWER",
-      "sector": "Power & Utilities",
-      "name": "Tata Power"
+      "symbol": "NYKAA",
+      "sector": "Consumer Tech",
+      "name": "Nykaa"
+    },
+    {
+      "symbol": "HUDCO",
+      "sector": "Financial Services",
+      "name": "HUDCO"
     },
     {
       "symbol": "NHPC",
@@ -23,9 +33,19 @@
       "name": "NHPC Ltd"
     },
     {
-      "symbol": "NYKAA",
-      "sector": "Consumer Tech",
-      "name": "Nykaa"
+      "symbol": "TATAPOWER",
+      "sector": "Power & Utilities",
+      "name": "Tata Power"
+    },
+    {
+      "symbol": "PFC",
+      "sector": "Financial Services",
+      "name": "Power Finance Corp"
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "sector": "Banking",
+      "name": "IDFC First Bank"
     },
     {
       "symbol": "PNB",
@@ -43,44 +63,9 @@
       "name": "Union Bank of India"
     },
     {
-      "symbol": "HUDCO",
-      "sector": "Financial Services",
-      "name": "HUDCO"
-    },
-    {
-      "symbol": "PFC",
-      "sector": "Financial Services",
-      "name": "Power Finance Corp"
-    },
-    {
-      "symbol": "IDFCFIRSTB",
-      "sector": "Banking",
-      "name": "IDFC First Bank"
-    },
-    {
-      "symbol": "BANKBARODA",
-      "sector": "Banking",
-      "name": "Bank of Baroda"
-    },
-    {
-      "symbol": "SOUTHBANK",
-      "sector": "Banking",
-      "name": "South Indian Bank"
-    },
-    {
-      "symbol": "RITES",
-      "sector": "Railways & Infra",
-      "name": "RITES Ltd"
-    },
-    {
-      "symbol": "CANBK",
-      "sector": "Banking",
-      "name": "Canara Bank"
-    },
-    {
-      "symbol": "IOB",
-      "sector": "Banking",
-      "name": "Indian Overseas Bank"
+      "symbol": "SUZLON",
+      "sector": "Renewable Energy",
+      "name": "Suzlon Energy"
     },
     {
       "symbol": "IREDA",
@@ -88,19 +73,44 @@
       "name": "IREDA"
     },
     {
-      "symbol": "VEDL",
+      "symbol": "TATASTEEL",
       "sector": "Metals & Mining",
-      "name": "Vedanta Ltd"
+      "name": "Tata Steel"
     },
     {
-      "symbol": "IDBI",
+      "symbol": "BEL",
+      "sector": "Defense",
+      "name": "Bharat Electronics"
+    },
+    {
+      "symbol": "RITES",
+      "sector": "Railways & Infra",
+      "name": "RITES Ltd"
+    },
+    {
+      "symbol": "BANKBARODA",
       "sector": "Banking",
-      "name": "IDBI Bank"
+      "name": "Bank of Baroda"
     },
     {
-      "symbol": "SUZLON",
-      "sector": "Renewable Energy",
-      "name": "Suzlon Energy"
+      "symbol": "BHEL",
+      "sector": "Capital Goods",
+      "name": "BHEL"
+    },
+    {
+      "symbol": "NMDC",
+      "sector": "Metals & Mining",
+      "name": "NMDC Ltd"
+    },
+    {
+      "symbol": "SOUTHBANK",
+      "sector": "Banking",
+      "name": "South Indian Bank"
+    },
+    {
+      "symbol": "IOB",
+      "sector": "Banking",
+      "name": "Indian Overseas Bank"
     },
     {
       "symbol": "MAHABANK",
@@ -108,19 +118,24 @@
       "name": "Bank of Maharashtra"
     },
     {
-      "symbol": "TATASTEEL",
+      "symbol": "IDBI",
+      "sector": "Banking",
+      "name": "IDBI Bank"
+    },
+    {
+      "symbol": "CANBK",
+      "sector": "Banking",
+      "name": "Canara Bank"
+    },
+    {
+      "symbol": "NATIONALUM",
       "sector": "Metals & Mining",
-      "name": "Tata Steel"
+      "name": "National Aluminium"
     },
     {
       "symbol": "IRFC",
       "sector": "Financial Services",
       "name": "Indian Railway Finance"
-    },
-    {
-      "symbol": "MOREPENLAB",
-      "sector": "Pharma",
-      "name": "Morepen Lab"
     },
     {
       "symbol": "TRIDENT",
@@ -133,14 +148,9 @@
       "name": "UCO Bank"
     },
     {
-      "symbol": "HFCL",
-      "sector": "Telecom & Infra",
-      "name": "HFCL Ltd"
-    },
-    {
-      "symbol": "NMDC",
-      "sector": "Metals & Mining",
-      "name": "NMDC Ltd"
+      "symbol": "NBCC",
+      "sector": "Construction",
+      "name": "NBCC India"
     },
     {
       "symbol": "IRCON",
@@ -148,19 +158,9 @@
       "name": "Ircon International"
     },
     {
-      "symbol": "BEL",
-      "sector": "Defense",
-      "name": "Bharat Electronics"
-    },
-    {
-      "symbol": "BHEL",
-      "sector": "Capital Goods",
-      "name": "BHEL"
-    },
-    {
-      "symbol": "NBCC",
-      "sector": "Construction",
-      "name": "NBCC India"
+      "symbol": "SAIL",
+      "sector": "Metals & Mining",
+      "name": "SAIL"
     },
     {
       "symbol": "RVNL",
@@ -168,14 +168,9 @@
       "name": "Rail Vikas Nigam"
     },
     {
-      "symbol": "RENUKA",
-      "sector": "Agri & Sugar",
-      "name": "Shree Renuka Sugars"
-    },
-    {
-      "symbol": "NATIONALUM",
-      "sector": "Metals & Mining",
-      "name": "National Aluminium"
+      "symbol": "HFCL",
+      "sector": "Telecom & Infra",
+      "name": "HFCL Ltd"
     },
     {
       "symbol": "IDEA",
@@ -183,9 +178,14 @@
       "name": "Vodafone Idea"
     },
     {
-      "symbol": "SAIL",
-      "sector": "Metals & Mining",
-      "name": "SAIL"
+      "symbol": "RENUKA",
+      "sector": "Agri & Sugar",
+      "name": "Shree Renuka Sugars"
+    },
+    {
+      "symbol": "SJVN",
+      "sector": "Power & Utilities",
+      "name": "SJVN Ltd"
     },
     {
       "symbol": "ZEEL",
@@ -198,9 +198,9 @@
       "name": "RailTel Corp"
     },
     {
-      "symbol": "SJVN",
-      "sector": "Power & Utilities",
-      "name": "SJVN Ltd"
+      "symbol": "MOREPENLAB",
+      "sector": "Pharma",
+      "name": "Morepen Lab"
     }
   ]
 }
